@@ -1,0 +1,8 @@
+[package]
+name = "ocupa"
+version = "0.1.0"
+edition = "2021"
+description = "Mostra as pastas que mais ocupam espaço no disco, em texto"
+license = "MIT"
+
+[dependencies]
